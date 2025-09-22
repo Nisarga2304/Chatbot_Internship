@@ -1,0 +1,7 @@
+
+streamlit
+langdetect
+transformers
+sentence-transformers
+torch
+googletrans==4.0.0-rc1

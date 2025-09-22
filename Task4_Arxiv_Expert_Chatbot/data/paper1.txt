@@ -1,0 +1,1 @@
+Title: Deep Learning for Image Classification\nAbstract: We propose a convolutional neural network architecture for image classification tasks. Experiments show high accuracy.

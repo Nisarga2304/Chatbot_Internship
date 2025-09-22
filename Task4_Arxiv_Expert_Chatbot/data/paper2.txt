@@ -1,0 +1,1 @@
+Title: Transformers and Attention Mechanisms\nAbstract: This paper explores transformer architectures and self-attention for NLP tasks.
